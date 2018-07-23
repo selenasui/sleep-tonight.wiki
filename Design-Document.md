@@ -1,5 +1,5 @@
 # Sleep Tonight
-The app encourages users to sleep at a consistent bedtime with alarms and notifications.
+The app encourages users to sleep at a consistent bedtime with persistent notifications.
 ​
 ## Audience
 Anyone of all ages who procrastinate sleeping daily and regret their decisions in the morning can use this app.
