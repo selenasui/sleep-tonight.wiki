@@ -12,7 +12,7 @@ A user opens the app and sets up their bedtime and other options. Before going t
 - `Bedtime` Core Data model
   - `bedTime: Date`
   - `prepTime: Date`
-  - `sleeping: Bool`
+  - `isSleeping: Bool`
 ​
 ## Views
 - 
