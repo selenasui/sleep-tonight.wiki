@@ -27,10 +27,10 @@ A user opens the app and sets up their bedtime and other options. Before going t
 # Weekly Milestone
 ## Week 4 - Usable Build
 [List of tasks needed to be complete before you can start user testing]
-- option to set bedtime alarm
+- option to set bedtime notification
 - option when to give reminder before bedtime
 - button to mark when going to sleep
-- regular notifications after bedtime
+- regular notifications after bedtime if user is still awake
 ​
 ## Week 5 - Finish Features
 [List of tasks to complete the implementation of features]
