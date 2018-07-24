@@ -45,17 +45,23 @@ A user opens the app and sets up their bedtime and other options. Before going t
     - pseudocode sleep/reset toggle logic
   - 11:00 - 12:00
     - implement sleep/reset toggle logic
-  - 1:00 - 2:00
+  - 1:00 - 3:00
     - research notifications feature
-  - 2:00 - 3:00
+- Friday
+  - 9:30 - 10:00
+    - review research
+  - 10:00 - 11:00
     - implement notifications for bedtime
+  - 11:00 - 12:00
+    - implement notifications for bedtime reminder
+  - Afternoon
+    - debug and user testing
 ​
 ## Week 5 - Finish Features
 - Monday
-  - 9:30 - 11:00
+  - 9:30 - 12:00
     - debug usable build
-  - 11:00 - 12:00
-    - implement notifications for bedtime reminder
+    - implement user testing notes
   - 1:00 - 2:00
     - pseudocode regular notifications after bedtime
   - 2:00 - 3:00
