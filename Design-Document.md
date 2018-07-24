@@ -16,9 +16,10 @@ A user opens the app and sets up their bedtime and other options. Before going t
 ​
 ## Views
 - MainView
+- BedtimeReminderTableViewCell
 ​
 ## Controllers
-- HomeViewController
+- MainViewController
 - SettingsViewController
 ​
 ## Other
