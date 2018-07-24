@@ -27,18 +27,48 @@ A user opens the app and sets up their bedtime and other options. Before going t
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
-[List of tasks needed to be complete before you can start user testing]
-- set bedtime option
-- bedtime reminder option
-- sleep/reset button
+- Wednesday
+  - 9:30 - 10:00
+    - create object on settings storyboard
+  - 10:00 - 11:00
+    - create Core Data model for bedtime
+  - 11:00 - 12:00
+    - save picked bedtime to model
+  - 1:00 - 2:00
+    - create bedtime reminder options on storyboard
+  - 2:00 - 3:00
+    - save picked reminder option to model
+- Thursday
+  - 9:30 - 10:00
+    - create sleep/reset button on storyboard
+  - 10:00 - 11:00
+    - pseudocode sleep/reset toggle logic
+  - 11:00 - 12:00
+    - implement sleep/reset toggle logic
+  - 1:00 - 2:00
+    - research notifications feature
+  - 2:00 - 3:00
+    - implement notifications for bedtime
 ​
 ## Week 5 - Finish Features
-[List of tasks to complete the implementation of features]
-- implement notifications
-- option for regular notifications after bedtime
+- Monday
+  - 9:30 - 11:00
+    - debug usable build
+  - 11:00 - 12:00
+    - implement notifications for bedtime reminder
+  - 1:00 - 2:00
+    - pseudocode regular notifications after bedtime
+  - 2:00 - 3:00
+    - implement regular notifications after bedtime
+- Tuesday
+  - Morning
+    - catch up on work
+  - 1:00 - 2:00
+    - find suitable color scheme
+  - 2:00 - 3:00
+    - implement color scheme for home screen toggle background
 ​
 ## Week 6 - Polish
-[List of tasks needed to polish and ship to the app store]
 - color scheme
 - sans-serif font family
 - images
