@@ -22,7 +22,7 @@ A user opens the app and sets up their bedtime and other options. Before going t
 - SettingsViewController
 ​
 ## Other
-- 
+- CoreDataHelper
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
