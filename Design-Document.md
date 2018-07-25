@@ -11,7 +11,7 @@ A user opens the app and sets up their bedtime and other options. Before going t
 ## Models
 - `Bedtime` Core Data model
   - `time: Date`
-  - `prepTime: Int`
+  - `prepTime: Double`
   - `isSleeping: Bool`
 ​
 ## Views
@@ -20,8 +20,8 @@ A user opens the app and sets up their bedtime and other options. Before going t
 ​
 ## Controllers
 - MainViewController
-- SettingsViewController
-- BedtimeReminderOptionsTableViewController
+- SettingsTableViewController
+- BedtimeReminderOptionsViewController
 ​
 ## Other
 - CoreDataHelper
