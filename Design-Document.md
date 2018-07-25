@@ -25,6 +25,7 @@ A user opens the app and sets up their bedtime and other options. Before going t
 ​
 ## Other
 - CoreDataHelper
+- Date+convertToString
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
