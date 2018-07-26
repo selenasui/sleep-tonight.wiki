@@ -15,7 +15,6 @@ A user opens the app and sets up their bedtime and other options. Before going t
   - `isSleeping: Bool`
 ​
 ## Views
-- MainView
 - BedtimeReminderOptionsTableViewCell
 ​
 ## Controllers
