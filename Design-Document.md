@@ -31,42 +31,40 @@ A user opens the app and sets up their bedtime and other options. Before going t
 - Wednesday
   - 9:30 - 10:00
     - create object on settings storyboard
-  - 10:00 - 11:00
     - create Core Data model for bedtime
-  - 11:00 - 12:00
+  - 10:00 - 11:00
     - save picked bedtime to model
-  - 1:00 - 2:00
+  - 11:00 - 12:00
     - create bedtime reminder options on storyboard
-  - 2:00 - 3:00
+  - 1:00 - 2:00
     - save picked reminder option to model
+  - 2:00 - 3:00
+    - create sleep/reset button on storyboard
 - Thursday
   - 9:30 - 10:00
-    - create sleep/reset button on storyboard
-  - 10:00 - 11:00
-    - pseudocode sleep/reset toggle logic
-  - 11:00 - 12:00
-    - implement sleep/reset toggle logic
-  - 1:00 - 3:00
+    - toggle sleep/reset button
+  - 10:00 - 12:00
     - research notifications feature
+  - 1:00 - 2:00
+    - implement notifications for bedtime
+  - 2:00 - 3:00
+    - implement notifications for bedtime reminder
 - Friday
   - 9:30 - 10:00
-    - review research
+    - debug notifications
   - 10:00 - 11:00
-    - implement notifications for bedtime
+    - implement persistent notifications after bedtime
   - 11:00 - 12:00
-    - implement notifications for bedtime reminder
+    - debug UI
   - Afternoon
     - debug and user testing
 ​
 ## Week 5 - Finish Features
 - Monday
-  - 9:30 - 12:00
+  - Morning
     - debug usable build
+  - Afternoon
     - implement user testing notes
-  - 1:00 - 2:00
-    - pseudocode regular notifications after bedtime
-  - 2:00 - 3:00
-    - implement regular notifications after bedtime
 - Tuesday
   - Morning
     - catch up on work
