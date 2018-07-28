@@ -16,6 +16,7 @@ A user opens the app and sets up their bedtime and other options. Before going t
 ​
 ## Views
 - BedtimeReminderOptionsTableViewCell
+![Prototype](https://files.slack.com/files-pri/TACEY3Z4Y-FBZHH1PJB/image_from_ios.jpg)
 ​
 ## Controllers
 - MainViewController
