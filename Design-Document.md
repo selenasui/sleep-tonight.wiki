@@ -13,6 +13,7 @@ A user opens the app and sets up their bedtime and other options. Before going t
   - `time: Date`
   - `prepTime: Double`
   - `isSleeping: Bool`
+- `Notification`
 ​
 ## Views
 - BedtimeReminderOptionsTableViewCell
