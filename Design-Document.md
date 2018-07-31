@@ -14,6 +14,7 @@ A user opens the app and sets up their bedtime and other options. Before going t
   - `prepTime: Double`
   - `isSleeping: Bool`
 - `Notification`
+- `ColorTheme`
 ​
 ## Views
 - BedtimeReminderOptionsTableViewCell
@@ -27,6 +28,7 @@ A user opens the app and sets up their bedtime and other options. Before going t
 ## Other
 - CoreDataHelper
 - Date+convertToString
+- UIColor+ST
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
