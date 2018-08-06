@@ -19,7 +19,6 @@ A user opens the app and sets up their bedtime and other options. Before going t
 ​
 ## Views
 - BedtimeReminderOptionsTableViewCell
-![Prototype](https://scontent-sjc3-1.xx.fbcdn.net/v/t1.15752-9/s2048x2048/37982898_2078329659086263_4917092900803706880_n.jpg?_nc_cat=0&oh=7f314f2721c69ca0fd8adfa308391877&oe=5BC708C2)
 ​
 ## Controllers
 - MainViewController
@@ -30,6 +29,10 @@ A user opens the app and sets up their bedtime and other options. Before going t
 - CoreDataHelper
 - Date+convertToString
 - UIColor+ST
+
+# Designs
+![Prototype](https://scontent-sjc3-1.xx.fbcdn.net/v/t1.15752-9/s2048x2048/37982898_2078329659086263_4917092900803706880_n.jpg?_nc_cat=0&oh=7f314f2721c69ca0fd8adfa308391877&oe=5BC708C2)
+![Settings Icon Design](https://scontent-sjc3-1.xx.fbcdn.net/v/t1.15752-9/s2048x2048/38731254_236131177037380_166163965330587648_n.jpg?_nc_cat=0&oh=c093cd86e1c6ec0252f5b47449ac98d2&oe=5C0722A2)
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
